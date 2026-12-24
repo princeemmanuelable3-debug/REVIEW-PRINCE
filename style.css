@@ -1,0 +1,224 @@
+body{
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(32, 32, 161, 0.164);
+    color: #ccc;
+}
+
+.s{
+    font-style: italic;
+}
+
+.t{
+    height: 70px;
+    width: 100%;
+    border-bottom-left-radius: 20px;    
+    border-bottom-right-radius: 20px;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    background: url('WhatsApp Image 2026-12-23 at 16.24.15.jpeg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: contain;
+}
+
+.c{
+    margin: auto;
+    position: absolute;
+    left: 0;
+}
+
+.f{
+    height: auto;
+    padding: 10px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 10px;
+    max-width: 700px;
+    width: 550px;
+    align-content: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-around;
+    align-content: center;
+    gap: 20px;
+    margin: auto;
+    border: 1px solid #000;
+    padding: 50px;
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+
+input{
+    width: 300px;
+}
+
+.p{
+    color: blue;
+}
+
+#select{
+    padding: 5px;
+    width: 88%;
+    border-radius: 7px;
+    height: 40px;
+    background: transparent;
+}
+
+#select option{
+    background: transparent;
+}
+
+
+
+/*le main */
+
+.main{
+    height: auto;
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px;
+}
+
+.prochain{
+    height: 80%;
+    height: auto;
+    padding: 10px;
+    border-radius: 15px;
+
+    background: rgb(26, 26, 56);
+    border: 1px solid #000;
+    box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.7);
+}
+
+.but{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.un{
+    width: 70%;
+}
+
+.de{
+    width: 20%;
+}
+
+.ex{
+    height: auto;
+    width: 100%;
+    border: 1px solid #000;
+    box-shadow: 0 0 10px 5px rgb(26, 26, 65);
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgb(26, 26, 56);
+
+}
+
+.exam{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.exam input, .revision input{
+    padding: 8px;
+    border-radius: 10px;
+    outline: white;
+    border: 1px solid #000;
+    background: transparent;
+}
+
+.revision, .quiz{
+    height: auto;
+    width: 100%;
+    border: 1px solid #000;
+    box-shadow: 0 0 10px 5px rgb(7, 7, 19);
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgb(26, 26, 56);
+}
+
+.pro{
+    height: auto;
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #000;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.mater{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+}
+
+.mater .row{
+    height: auto;
+    width: 100%;
+    border: 1px solid #000;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 1s ease;
+}
+
+.mater .row:hover{
+    background: blue;
+}
+
+.score{
+    height: auto;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Compte */
+.com{
+    display: flex;
+    height: auto;
+    width: 100%;
+    text-align: center;
+    padding: 2px;
+    justify-content: center;
+}
+
+.etat{
+    height: auto;
+    width: 100%;
+}
